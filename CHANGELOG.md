@@ -9,6 +9,7 @@
 - **Help:** 13 pages about everything the mod can do, with the keys you have set. It moved from the orders to the settings
 - **Button prompts:** with Fish Scale 1.4.0 the mod shows PlayStation or Xbox as set in your runner and follows within a second when you change it (Larp More Better and VODKA). You can also choose in the settings
 - **Chinese,** Simplified (translated by MYAOAYM) and Traditional (translated by jermaineho)
+- **Portuguese (PT-PT):** all texts, fish names, book facts and order dialogue, translated by [rdguerreiro](https://github.com/rdguerreiro). The mod follows Portuguese (including Brazilian) in the game; `LANGUAGE = "pt"` sets it for good
 - **Harpoon with or without the rope:** always, never or ask, on the Equipment page or in the basket menu. The question no longer has to come every time
 
 **Better**
