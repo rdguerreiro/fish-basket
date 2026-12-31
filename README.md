@@ -16,6 +16,7 @@ In the base game you can only throw your catch back. Fish Basket lets you keep i
 - **Settings in the app (new in 1.9):** Behind the ship's wheel you give the mod other keys on the keyboard, choose PlayStation or Xbox prompts, and find 13 help pages about everything the mod can do. Your keys are kept when you update. Keys the game needs itself are refused, and a key that is already taken is swapped.
 - **The right buttons (new in 1.9):** With Fish Scale the mod shows the button prompts that are set in your runner, PlayStation or Xbox, and follows within a second when you change them (Larp More Better and VODKA).
 - **Chinese (new in 1.9):** Simplified and Traditional, chosen by the language of your game.
+- **Portuguese:** European Portuguese (PT-PT), also chosen when the game is set to Portuguese or Brazilian Portuguese.
 - **Fish orders on Jason's phone:** The app **Fish Basket** has a cork board full of notes. 28 restaurants, bars and shops order what they need. Accept up to 3 at a time, catch the fish and deliver them: it pays more than just selling, and a long way pays extra. Some want them fresh from the water, some want big ones, some only from the harpoon, and some only fish caught at night. After 3, 8 and 15 orders a customer gives you a star, and each star pays 5 % more.
 - **Your orders on the screen:** Every order you accept hangs at the left edge as a small note: what is missing, how much time is left and what else the buyer asks for. Its marker on the map turns pink once you have everything, and your navigation shows the way.
 - **Order book and map:** Everything you delivered with its receipt, your customers and their stars, and a map of Leonida with all buyers and the places where you last caught each fish.
@@ -57,7 +58,7 @@ In the base game you can only throw your catch back. Fish Basket lets you keep i
 - **Real weight (with Fish Scale):** With the included plugin `Patasnijak_FishScale.asi`, every fish goes into the basket with the exact weight from the catch screen, and shows it the same way (1.05 kg, not 1.1 kg).
 - **Glowing lure (with Fish Scale):** While your lure is in the water, a small red dot pulses on it, and at night it casts a faint red light on the water. Spot the fish school in focus mode (L3 + R3), then steer your lure right into it. The dot hides behind your character, people, cars and walls.
 - **The line can snap (with Fish Scale):** While your lure is in the water, a bar shows the tension of your line: **green** = fine, **yellow** = careful, **red** = let go. Keep reeling in the red and the line snaps – the fish is gone. Stop reeling while the fish thrashes, reel in while it rests, and you land it. Leading the fish with the rod is safe. Difficulty: easy, normal, hard or off.
-- **Follows your game settings:** Text appears in English, German, Spanish or Chinese (Simplified or Traditional) depending on your game language, and weights show in pounds/ounces or kilograms depending on your unit setting. Both can be fixed in the settings.
+- **Follows your game settings:** Text appears in English, German, Spanish, Portuguese or Chinese (Simplified or Traditional) depending on your game language, and weights show in pounds/ounces or kilograms depending on your unit setting. Both can be fixed in the settings.
 
 ### Locations
 
@@ -216,7 +217,7 @@ VISE itself is not touched.
 
 Open `Patasnijak_FishBasket.luau` in any text editor. The `SETTINGS` section at the top lets you change:
 
-- **Language:** `LANGUAGE = "auto"` (follows the game), `"en"`, `"de"`, `"es"`, `"zh"` (Simplified Chinese) or `"zht"` (Traditional Chinese). The texts are in `scripts\lib`
+- **Language:** `LANGUAGE = "auto"` (follows the game), `"en"`, `"de"`, `"es"`, `"pt"` (Portuguese), `"zh"` (Simplified Chinese) or `"zht"` (Traditional Chinese). The texts are in `scripts\lib`
 - **Keys:** the ones on the keyboard are easier to change in the app under **Settings**; what you choose there counts more than the file and stays after an update. In the file: `KEY_…` for the keyboard, `PAD_…` for the controller
 - **Basket size:** `BASKET_SIZE` (default 6)
 - **Cooler:** `COOLER = true/false`, `COOLER_CARRY = true/false` (false: the cooler's fish go into the basket like in 1.3), `RELEASE_SECONDS` (0 = wait for your button, 3 = keep the catch by itself after 3 seconds like before), `COOLER_SIZE` (default 20), `COOLER_BEHIND` (how far behind you it appears)
@@ -296,6 +297,7 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 - **Mod, plugin and installer:** Patasnijak
 - **[BryanCisf](https://github.com/BryanCisf30):** Spanish translation, the menu fix (found and first solved), and the ideas for 1.7: freshness, moving fish between basket and cooler, and showing what's in the cooler. Thank you!
+- **[rdguerreiro](https://github.com/rdguerreiro):** Portuguese (PT-PT) translation. Thank you!
 - **[MYAOAYM](https://github.com/MYAOAYM):** translation into Simplified Chinese. Thank you!
 - **[jermaineho](https://github.com/jermaineho):** translation into Traditional Chinese, and the official Chinese names of fish and places for both. Thank you!
 - **midgta:** the idea to change the keys and keep them after an update. Thank you!

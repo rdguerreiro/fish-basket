@@ -75,7 +75,7 @@ end
 -- SETTINGS
 -- ============================================================================
 
-local LANGUAGE = "auto"         -- "auto" = like the game, "en" = English, "de" = Deutsch, "es" = Español, "zh" = 简体中文, "zht" = 繁體中文
+local LANGUAGE = "auto"         -- "auto" = like the game, "en" = English, "de" = Deutsch, "es" = Español, "pt" = Português, "zh" = 简体中文, "zht" = 繁體中文
 -- The keys on the keyboard: easier to change in the app on the phone (Settings). What is chosen there counts more
 -- than what stands here, and an update doesn't reset it.
 local KEY_KEEP = "B" -- K is already the camera in vise-mnk
@@ -342,7 +342,7 @@ local SPECIES: { Species } = TEXT.species -- (in scripts/lib/Patasnijak_FishBask
 
 -- What the mod uses right now. With "auto" these follow the game's settings
 -- (read every few seconds, see refresh_game_settings); until then English / lb.
-local current_lang = if LANGUAGE == "de" or LANGUAGE == "es" or (TEXT.cjk and TEXT.cn[LANGUAGE]) then LANGUAGE else "en"
+local current_lang = if LANGUAGE == "de" or LANGUAGE == "es" or LANGUAGE == "pt" or (TEXT.cjk and TEXT.cn[LANGUAGE]) then LANGUAGE else "en"
 if TEXT.cjk then -- (Chinese: the game's own boxes have no letters for it)
     TEXT.cjk.use(current_lang)
     TEXT.cjk.game = LANGUAGE == "auto"
@@ -376,12 +376,12 @@ local function tr(key: string, ...: any): string
 end
 
 local function species_name(s: Species): string
-    return if TEXT.cjk and TEXT.cjk.on then TEXT.cn[current_lang].fish[s.key] or s.en elseif current_lang == "de" then s.name elseif current_lang == "es" then TEXT.fish_es[s.key] or s.en else s.en
+    return if TEXT.cjk and TEXT.cjk.on then TEXT.cn[current_lang].fish[s.key] or s.en elseif current_lang == "de" then s.name elseif current_lang == "es" then TEXT.fish_es[s.key] or s.en elseif current_lang == "pt" then TEXT.fish_pt[s.key] or s.en else s.en
 end
 
 local function rarity_name(r: number): string
     local entry = RARITY[r]
-    return if TEXT.cjk and TEXT.cjk.on then TEXT.cn[current_lang].rarity[r] elseif current_lang == "de" then entry.name elseif current_lang == "es" then TEXT.rarity_es[r] else entry.en
+    return if TEXT.cjk and TEXT.cjk.on then TEXT.cn[current_lang].rarity[r] elseif current_lang == "de" then entry.name elseif current_lang == "es" then TEXT.rarity_es[r] elseif current_lang == "pt" then TEXT.rarity_pt[r] else entry.en
 end
 
 local SAVE_NAME = "Fischkorb"
@@ -728,7 +728,7 @@ local function kg(grams: number): string
     if grams >= 10000 then -- (25 kg instead of 25.00 kg)
         text = string.gsub(string.gsub(text, "0+$", ""), "%.$", "")
     end
-    if current_lang == "de" or current_lang == "es" then
+    if current_lang == "de" or current_lang == "es" or current_lang == "pt" then
         text = (string.gsub(text, "%.", ","))
     end
     return text .. " kg"

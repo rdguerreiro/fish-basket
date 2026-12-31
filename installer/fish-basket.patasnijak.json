@@ -900,9 +900,23 @@
       "quiet": true
     },
     {
+      "source": "Patasnijak_FishBasket/book_stamp_pt_1.png",
+      "folder": "scripts/Patasnijak_FishBasket",
+      "name": "book_stamp_pt_1.png",
+      "old_names": [],
+      "quiet": true
+    },
+    {
       "source": "Patasnijak_FishBasket/book_stamp_es_2.png",
       "folder": "scripts/Patasnijak_FishBasket",
       "name": "book_stamp_es_2.png",
+      "old_names": [],
+      "quiet": true
+    },
+    {
+      "source": "Patasnijak_FishBasket/book_stamp_pt_2.png",
+      "folder": "scripts/Patasnijak_FishBasket",
+      "name": "book_stamp_pt_2.png",
       "old_names": [],
       "quiet": true
     },
@@ -914,9 +928,23 @@
       "quiet": true
     },
     {
+      "source": "Patasnijak_FishBasket/book_stamp_pt_3.png",
+      "folder": "scripts/Patasnijak_FishBasket",
+      "name": "book_stamp_pt_3.png",
+      "old_names": [],
+      "quiet": true
+    },
+    {
       "source": "Patasnijak_FishBasket/book_stamp_es_4.png",
       "folder": "scripts/Patasnijak_FishBasket",
       "name": "book_stamp_es_4.png",
+      "old_names": [],
+      "quiet": true
+    },
+    {
+      "source": "Patasnijak_FishBasket/book_stamp_pt_4.png",
+      "folder": "scripts/Patasnijak_FishBasket",
+      "name": "book_stamp_pt_4.png",
       "old_names": [],
       "quiet": true
     },
@@ -1054,6 +1082,13 @@
       "quiet": true
     },
     {
+      "source": "Patasnijak_FishBasket/stamp_pt.png",
+      "folder": "scripts/Patasnijak_FishBasket",
+      "name": "stamp_pt.png",
+      "old_names": [],
+      "quiet": true
+    },
+    {
       "source": "Patasnijak_FishBasket/stamp_shadow.png",
       "folder": "scripts/Patasnijak_FishBasket",
       "name": "stamp_shadow.png",
@@ -1187,9 +1222,23 @@
       "quiet": true
     },
     {
+      "source": "Patasnijak_FishBasket/order_stamp_pt_ready.png",
+      "folder": "scripts/Patasnijak_FishBasket",
+      "name": "order_stamp_pt_ready.png",
+      "old_names": [],
+      "quiet": true
+    },
+    {
       "source": "Patasnijak_FishBasket/order_stamp_es_taken.png",
       "folder": "scripts/Patasnijak_FishBasket",
       "name": "order_stamp_es_taken.png",
+      "old_names": [],
+      "quiet": true
+    },
+    {
+      "source": "Patasnijak_FishBasket/order_stamp_pt_taken.png",
+      "folder": "scripts/Patasnijak_FishBasket",
+      "name": "order_stamp_pt_taken.png",
       "old_names": [],
       "quiet": true
     },
@@ -1218,6 +1267,13 @@
       "source": "Patasnijak_FishBasket/order_stamp_es_paid.png",
       "folder": "scripts/Patasnijak_FishBasket",
       "name": "order_stamp_es_paid.png",
+      "old_names": [],
+      "quiet": true
+    },
+    {
+      "source": "Patasnijak_FishBasket/order_stamp_pt_paid.png",
+      "folder": "scripts/Patasnijak_FishBasket",
+      "name": "order_stamp_pt_paid.png",
       "old_names": [],
       "quiet": true
     },
